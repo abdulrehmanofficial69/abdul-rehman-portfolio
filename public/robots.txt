@@ -1,0 +1,16 @@
+# Abdul Rehman — Portfolio
+# Allow all public crawling. No noindex pages on this site.
+User-agent: *
+Allow: /
+
+# AI / LLM crawlers are welcome on public pages (see /llms.txt).
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://abdulrehman-portfolio.vercel.app/sitemap.xml

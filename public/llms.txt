@@ -1,0 +1,59 @@
+# Abdul Rehman — Portfolio
+
+> Abdul Rehman is an accountant, digital marketer and safety supervisor from Abbottabad, Pakistan. He works in accounting and audit, SEO, web development, e-commerce and workplace safety supervision. He replies to enquiries within 24 hours.
+
+## Who he is
+
+- Name: Abdul Rehman (LinkedIn: Abdul (Jani) Rehman)
+- Roles: Accountant | Digital Marketer | Safety Supervisor
+- Location: Abbottabad, Pakistan
+- Email: janirehman3@gmail.com
+- Phone: +92 345 0690344
+- LinkedIn: https://www.linkedin.com/in/abdul-rehman-559a7025b/
+- Languages: Urdu (Native), English (Fluent)
+- Education: BS Commerce (Accounting & Finance), Abbottabad University of Science and Technology, 2023, CGPA 2.94/4.0; Diploma in Information Technology (DIT), 2021, Grade A (1007/1400); FSc (Pre-Engineering), 2019; Matric, 2017
+
+## Services
+
+- Accounting & Audit: bookkeeping, financial reporting, tax planning, audit services
+- Search Engine Optimization: on-page, off-page, technical and local SEO
+- Web Development: blog websites, e-commerce sites, custom web applications, responsive design
+- Digital Marketing: social media marketing, content strategy, brand development, campaign management
+- E-commerce Setup: Shopify, WooCommerce, Amazon Affiliate, store optimisation
+- Digital Strategy: strategy planning, digital transformation, process optimisation, growth consulting
+- Workplace Safety Supervision: hazard identification, safety inspections, safe work practices, safety awareness
+
+## Projects
+
+- Noor Perfumes Website — e-commerce website for luxury perfumes. React, Node.js, MongoDB, Stripe API.
+- ASRA Rent A Car — car rental platform with booking system. WordPress, WooCommerce.
+- Echelon Digital Marketing — digital marketing agency website. Next.js, Tailwind CSS, Supabase, Email.js.
+- Note: live URLs for these three projects were not published on the reference site and are not claimed here. Add verified URLs before linking them as live sites.
+
+## Experience
+
+- Freelancer (Self-Employed), Jan 2021 – Present, Remote — digital marketing, web development and SEO
+- Assistant Instructor / Computer Lab Attendant / Office Administrator, COMSATS University Islamabad, Abbottabad Campus, Aug 2023 – Present
+- Sales & Marketing Executive, Wolf Tech Software Solution, Nov 2025 – Feb 2026
+- Computer Lab Assistant, The New Generation City of Schools (TNG), Mar 2023 – Jan 2025
+- Account Trainee, ATLAC Management Consultant, Jan 2023 – Apr 2023, Abbottabad
+
+## Certifications
+
+- Digital Marketing & SEO — NAVTTC, Grade A+, COMSATS University Islamabad, Abbottabad Campus, Feb–May 2024
+- Safety Supervisor — 6-month Technical & Vocational Training Course, Government Technical & Vocational Center (Boys), Abbottabad, 2025
+
+## Key pages
+
+- Home: https://abdulrehman-portfolio.vercel.app/
+- About: https://abdulrehman-portfolio.vercel.app/about
+- Services: https://abdulrehman-portfolio.vercel.app/services
+- Projects: https://abdulrehman-portfolio.vercel.app/projects
+- Experience: https://abdulrehman-portfolio.vercel.app/experience
+- Contact: https://abdulrehman-portfolio.vercel.app/contact
+- Sitemap: https://abdulrehman-portfolio.vercel.app/sitemap.xml
+- Previous version: https://abdulrehman-hub.lovable.app/
+
+## Source note
+
+- Facts above are taken from the verified reference site https://abdulrehman-hub.lovable.app/ (checked 3 Dec 2026). Nothing here is invented. If a fact is missing — for example a project live URL — it is marked as missing, not guessed.
