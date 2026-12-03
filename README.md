@@ -4,7 +4,7 @@ Personal portfolio for **Abdul Rehman — Accountant, Digital Marketer & Safety 
 
 Rebuilt from the verified reference site **https://abdulrehman-hub.lovable.app/** (checked 3 Dec 2026) as a clean, production-grade static site — no framework, no gradients, no tracking, no invented facts.
 
-- **Live (after deploy):** https://abdulrehman-portfolio.vercel.app/ — *placeholder domain, see “Set your real domain” below*
+- **Live (after deploy):** https://abdul-rehman-portfolio-blush.vercel.app/ — *placeholder domain, see “Set your real domain” below*
 - **Previous version:** https://abdulrehman-hub.lovable.app/
 - **Contact:** janirehman3@gmail.com · +92 345 0690344 · [LinkedIn](https://www.linkedin.com/in/abdul-rehman-559a7025b/)
 
@@ -58,12 +58,12 @@ npm run check    # SEO smoke check on dist/ — 60 checks, must all pass
 
 ## Set your real domain (do this first after deploy)
 
-The placeholder `https://abdulrehman-portfolio.vercel.app` is used in **canonicals, Open Graph, JSON-LD, `public/sitemap.xml`, `public/robots.txt`, `public/llms.txt`, `.env.example` and the contact-form `_next` URL**. After Vercel gives you the real URL (or you add a custom domain), replace it everywhere:
+The placeholder `https://abdul-rehman-portfolio-blush.vercel.app` is used in **canonicals, Open Graph, JSON-LD, `public/sitemap.xml`, `public/robots.txt`, `public/llms.txt`, `.env.example` and the contact-form `_next` URL**. After Vercel gives you the real URL (or you add a custom domain), replace it everywhere:
 
 ```bash
 # from the project root — replace with your real URL, no trailing slash
 grep -rl "abdulrehman-portfolio.vercel.app" --include="*.html" --include="*.xml" --include="*.txt" --include="*.md" . | grep -v node_modules | grep -v dist
-# then edit those files (or: sed -i 's|https://abdulrehman-portfolio.vercel.app|https://YOUR-REAL-DOMAIN|g' <each file>)
+# then edit those files (or: sed -i 's|https://abdul-rehman-portfolio-blush.vercel.app|https://YOUR-REAL-DOMAIN|g' <each file>)
 npm run build && npm run check
 ```
 
@@ -89,7 +89,7 @@ Replace `<YOUR-USERNAME>` with your GitHub username. If the repo already exists 
 3. **Environment variables:** none required. Optionally set `SITE_URL` to your live URL — it is documentation only; canonicals are hard-coded in the HTML (see above).
 4. Click **Deploy**. Vercel gives you `https://<project>.vercel.app` over HTTPS automatically.
 5. Verify (see checklist): open `https://<your-url>/`, `/sitemap.xml`, `/robots.txt`, `/llms.txt`, `/about` — all must return **200**, no redirect loop.
-6. If the URL is not `abdulrehman-portfolio.vercel.app`, do the domain replacement above, commit, push — Vercel redeploys automatically.
+6. Live URL is now `https://abdul-rehman-portfolio-blush.vercel.app` (set 3 Dec 2026). If the URL ever changes, repeat the domain replacement above, commit, push — Vercel redeploys automatically.
 7. **Custom domain (optional):** Vercel Dashboard → Project → Settings → Domains → add your domain, follow the DNS steps, wait for SSL to show “Valid”. Then repeat the domain replacement with the custom domain as canonical.
 
 ## Search Console — after deploy

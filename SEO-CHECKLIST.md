@@ -3,14 +3,14 @@
 Verified locally 3 Dec 2026: `npm run build` succeeds, `npm run check` = **60/60 PASS**, sitemap is valid XML, all JSON-LD parses, heading order is clean on all 6 pages, and there is **no `gradient(` anywhere in `dist/`**.
 
 Canonical base used everywhere (placeholder — replace after deploy, see README):
-`https://abdulrehman-portfolio.vercel.app`
+`https://abdul-rehman-portfolio-blush.vercel.app`
 
 ## Done in code
 
 | # | Item | Where / how | Status |
 | --- | --- | --- | --- |
 | 1 | `sitemap.xml` | `public/sitemap.xml` — 6 clean URLs, `lastmod 2026-12-03`. Vite copies `public/` to `dist/`, so it serves at `/sitemap.xml`. Valid XML, verified with Python `xml.etree`. | ✅ Done |
-| 2 | `robots.txt` | `public/robots.txt` — `User-agent: * / Allow: /`, plus explicit `Allow` for GPTBot, ClaudeBot, PerplexityBot, and `Sitemap: https://abdulrehman-portfolio.vercel.app/sitemap.xml`. | ✅ Done |
+| 2 | `robots.txt` | `public/robots.txt` — `User-agent: * / Allow: /`, plus explicit `Allow` for GPTBot, ClaudeBot, PerplexityBot, and `Sitemap: https://abdul-rehman-portfolio-blush.vercel.app/sitemap.xml`. | ✅ Done |
 | 3 | No `noindex` | No `noindex` meta tag and no `X-Robots-Tag: noindex` header anywhere. `vercel.json` sets only security headers (`X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy`) — no robots header. Every page has `<meta name="robots" content="index, follow">`. `npm run check` greps for it. | ✅ Done |
 | 4 | Canonical tags | Every page has its own `<link rel="canonical">`: `/`, `/about`, `/services`, `/projects`, `/experience`, `/contact`. All HTTPS, no trailing slash except home. | ✅ Done |
 | 5 | Meta titles | Unique per page, e.g. home “Abdul Rehman — Accountant, Digital Marketer & Safety Supervisor \| Abbottabad, Pakistan”, About/Services/Projects/Experience/Contact each different. | ✅ Done |
@@ -43,7 +43,7 @@ Canonical base used everywhere (placeholder — replace after deploy, see README
 
 1. Go to https://search.google.com/search-console/ and sign in with the Google account you want to own the property (use the account that owns the site, not a throwaway).
 2. Top-left property selector → **Add property** → choose **URL prefix** (not Domain, unless you own the DNS for a custom domain).
-3. Enter the **exact live URL with no trailing slash**, e.g. `https://abdulrehman-portfolio.vercel.app` (or your custom domain `https://www.yourdomain.com`). Click Continue.
+3. Enter the **exact live URL with no trailing slash**, e.g. `https://abdul-rehman-portfolio-blush.vercel.app` (or your custom domain `https://www.yourdomain.com`). Click Continue.
 4. Verify ownership — pick **one**:
    - **HTML tag (easiest on Vercel):** copy the `<meta name="google-site-verification" content="…">` tag, paste it into the `<head>` of **all 6 HTML files** (right after the `description` meta), commit, push, wait for Vercel to redeploy, then click Verify. *Do not commit the tag here — only you have it.*
    - **DNS TXT (custom domain only):** add the TXT record at your DNS provider, wait for propagation, then Verify.
@@ -66,7 +66,7 @@ Everything below was **checked on the live reference site on 3 Dec 2026** and is
 
 | # | Missing value | Where it goes | How to fill it |
 | --- | --- | --- | --- |
-| 1 | **Real Vercel URL / custom domain** | Canonicals, OG, JSON-LD, `sitemap.xml`, `robots.txt`, `llms.txt`, `.env.example`, contact `_next` | Deploy, copy the URL, find-replace `https://abdulrehman-portfolio.vercel.app` everywhere (see README), rebuild + `npm run check` |
+| 1 | **Real Vercel URL / custom domain** | Canonicals, OG, JSON-LD, `sitemap.xml`, `robots.txt`, `llms.txt`, `.env.example`, contact `_next` | Deploy, copy the URL, find-replace `https://abdul-rehman-portfolio-blush.vercel.app` everywhere (see README), rebuild + `npm run check` |
 | 2 | **Project live URLs** — Noor Perfumes, ASRA Rent A Car, Echelon | `projects.html` + `llms.txt` + JSON-LD `CreativeWork.url` | Give me the 3 URLs (or “not live / client-confidential”) — I will add real links, or keep the current honest “no link claimed” note |
 | 3 | **Google Search Console verification code** | `<head>` of all 6 pages | Follow item 19 above; send me the tag and I will add it, or paste it yourself |
 | 4 | **Any other social profile** (GitHub, Instagram, X, YouTube) | Footer / JSON-LD `sameAs` / `llms.txt` | Only LinkedIn is verified. Send a URL only if it is yours and public |

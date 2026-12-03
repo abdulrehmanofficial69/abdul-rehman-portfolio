@@ -13,4 +13,4 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
-Sitemap: https://abdulrehman-portfolio.vercel.app/sitemap.xml
+Sitemap: https://abdul-rehman-portfolio-blush.vercel.app/sitemap.xml

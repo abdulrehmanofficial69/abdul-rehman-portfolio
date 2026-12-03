@@ -45,13 +45,13 @@
 
 ## Key pages
 
-- Home: https://abdulrehman-portfolio.vercel.app/
-- About: https://abdulrehman-portfolio.vercel.app/about
-- Services: https://abdulrehman-portfolio.vercel.app/services
-- Projects: https://abdulrehman-portfolio.vercel.app/projects
-- Experience: https://abdulrehman-portfolio.vercel.app/experience
-- Contact: https://abdulrehman-portfolio.vercel.app/contact
-- Sitemap: https://abdulrehman-portfolio.vercel.app/sitemap.xml
+- Home: https://abdul-rehman-portfolio-blush.vercel.app/
+- About: https://abdul-rehman-portfolio-blush.vercel.app/about
+- Services: https://abdul-rehman-portfolio-blush.vercel.app/services
+- Projects: https://abdul-rehman-portfolio-blush.vercel.app/projects
+- Experience: https://abdul-rehman-portfolio-blush.vercel.app/experience
+- Contact: https://abdul-rehman-portfolio-blush.vercel.app/contact
+- Sitemap: https://abdul-rehman-portfolio-blush.vercel.app/sitemap.xml
 - Previous version: https://abdulrehman-hub.lovable.app/
 
 ## Source note
