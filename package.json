@@ -1,1 +1,16 @@
-{"description":"Personal developer portfolio for Abdul Rehman — Accountant, Digital Marketer, Safety Supervisor. Static multi-page site, no framework, no gradients.","devDependencies":{"vite":"^6.0.0"},"name":"abdul-rehman-portfolio","private":true,"scripts":{"build":"vite build","check":"node scripts/check-seo.mjs","dev":"vite","preview":"vite preview"},"type":"module","version":"1.0.0"}
+{
+  "description": "Personal developer portfolio for Abdul Rehman \u2014 Accountant, Digital Marketer, Safety Supervisor. Static multi-page site, no framework, no gradients.",
+  "devDependencies": {
+    "vite": "^6.0.0"
+  },
+  "name": "abdul-rehman-portfolio",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/decode-cv.mjs && vite build",
+    "check": "node scripts/check-seo.mjs",
+    "dev": "vite",
+    "preview": "vite preview"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
